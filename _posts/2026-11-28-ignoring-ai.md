@@ -29,7 +29,7 @@ The work that a human does builds a deeper level understanding of the subject ma
 
 The matter becomes the playground for the human mind. 
 
-Without AI, a human can deeply think about the topic, make sense of what they understand about it, and discover what does not make sense. That mental struggle and contemplation is where genuine mastery and intellectual strength develop.
+Without AI, a human can deeply think about the topic, make sense of what they understand about it, and discover what does not make sense. That mental contemplation is where genuine mastery and intellectual strength develop.
 
 ---
 
